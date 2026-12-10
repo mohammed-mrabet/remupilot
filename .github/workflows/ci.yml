@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    name: Règles de paie et formules du classeur
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: LibreOffice (recalcul du classeur sans Excel)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libreoffice-calc
+      - run: pip install -r requirements.txt
+      - name: Données et export Power BI à jour
+        run: |
+          python python/generer_donnees.py
+          python python/exporter_powerbi.py
+          git diff --exit-code -- data powerbi/donnees
+      - name: Tests (règles + test différentiel du classeur)
+        run: python -m pytest -v
+      - name: Classeur recalculé
+        run: |
+          python python/construire_classeur.py
+          python python/recalculer.py CampagneRemuneration.xlsx
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CampagneRemuneration
+          path: CampagneRemuneration.xlsx

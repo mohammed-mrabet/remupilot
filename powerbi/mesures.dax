@@ -1,0 +1,29 @@
+// Mesures DAX du tableau de bord « Campagne de rémunération »
+// Tables : fait_campagne, dim_grade, parametres (powerbi/donnees/*.csv ou export de la macro ExporterPowerBI)
+// Relation : dim_grade[Grade] 1 -> * fait_campagne[Grade]
+
+Effectif = COUNTROWS ( fait_campagne )
+Salariés exclus = CALCULATE ( [Effectif], fait_campagne[Exclu] = 1 )
+Taux de données à corriger = DIVIDE ( [Salariés exclus], [Effectif] )
+
+Masse de base = CALCULATE ( SUM ( fait_campagne[SalaireBase] ), fait_campagne[Exclu] = 0 )
+Augmentations = CALCULATE ( SUM ( fait_campagne[Augmentation] ), fait_campagne[Exclu] = 0 )
+% d'augmentation = DIVIDE ( [Augmentations], [Masse de base] )
+
+Budget augmentations =
+    [Masse de base] * LOOKUPVALUE ( parametres[Valeur], parametres[Parametre], "BudgetAug" )
+Consommation du budget = DIVIDE ( [Augmentations], [Budget augmentations] )
+
+Bonus accordés = CALCULATE ( SUM ( fait_campagne[Bonus] ), fait_campagne[Exclu] = 0 )
+Gain net moyen = CALCULATE ( AVERAGE ( fait_campagne[GainNet] ), fait_campagne[Exclu] = 0 )
+
+Coût annuel avant = SUM ( fait_campagne[CoutAnnuelAvant] )
+Coût annuel après = SUM ( fait_campagne[CoutAnnuelApres] )
+Coût supplémentaire = [Coût annuel après] - [Coût annuel avant]
+Hausse du coût employeur = DIVIDE ( [Coût supplémentaire], [Coût annuel avant] )
+
+Salaire moyen F = CALCULATE ( AVERAGE ( fait_campagne[SalaireBase] ), fait_campagne[Sexe] = "F", fait_campagne[Exclu] = 0 )
+Salaire moyen H = CALCULATE ( AVERAGE ( fait_campagne[SalaireBase] ), fait_campagne[Sexe] = "H", fait_campagne[Exclu] = 0 )
+Écart F/H = DIVIDE ( [Salaire moyen H] - [Salaire moyen F], [Salaire moyen H] )
+
+Compa-ratio moyen = CALCULATE ( AVERAGE ( fait_campagne[CompaRatio] ), fait_campagne[Exclu] = 0 )

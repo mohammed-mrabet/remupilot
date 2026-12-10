@@ -1,0 +1,7 @@
+Matricule;Anomalie;Bloquant
+E0007;Matricule en double;Oui
+E0007;Matricule en double;Oui
+E0023;Salaire de base inférieur au SMIG;Non
+E0041;Note de performance manquante ou invalide;Oui
+E0077;Grade inconnu;Oui
+E0102;Date d'entrée manquante ou après la campagne;Oui

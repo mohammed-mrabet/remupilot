@@ -1,0 +1,151 @@
+Matricule;Nom;Prenom;Sexe;Departement;Grade;DateEntree;SalaireBase;NotePerformance;PersonnesACharge
+E0001;Benjelloun;Yasmine;F;Conseil;Assistant;2019-05-29;4450;3;0
+E0002;Tazi;Ilyas;H;Fiscalité;Assistant;2023-07-07;4800;4;0
+E0003;Chraibi;Adil;H;Fiscalité;Assistant;2021-12-26;7350;3;3
+E0004;Naciri;Meryem;F;Fiscalité;Assistant;2024-11-30;5850;4;3
+E0005;Bennani;Ilyas;H;Fiscalité;Assistant;2024-08-09;7300;4;1
+E0006;Tazi;Sara;F;Conseil;Assistant;2022-02-08;7800;3;0
+E0007;Belkadi;Imane;F;Financial Advisory;Assistant;2019-11-21;7150;3;0
+E0007;Belkadi;Hiba;F;Audit;Assistant;2023-05-11;4250;3;1
+E0009;Alaoui;Houda;F;Audit;Assistant;2021-09-03;4600;1;2
+E0010;Naciri;Othmane;H;Conseil;Assistant;2022-06-13;5200;4;3
+E0011;Haddad;Ayoub;H;Audit;Assistant;2021-05-26;4850;3;1
+E0012;Ouazzani;Adil;H;Conseil;Assistant;2020-07-01;6650;2;0
+E0013;Naciri;Sara;F;Conseil;Assistant;2025-03-10;6000;4;4
+E0014;Belkadi;Anas;H;Financial Advisory;Assistant;2024-01-16;7700;5;3
+E0015;Sefrioui;Loubna;F;Conseil;Assistant;2025-03-13;4900;4;0
+E0016;Benjelloun;Mehdi;H;Fiscalité;Assistant;2020-03-19;5100;3;2
+E0017;Filali;Mehdi;H;Audit;Assistant;2025-08-08;7300;3;0
+E0018;El Fassi;Loubna;F;Fiscalité;Assistant;2022-03-29;4650;4;1
+E0019;Filali;Othmane;H;Fiscalité;Assistant;2019-05-27;5650;2;3
+E0020;Berrada;Meryem;F;Audit;Assistant;2023-03-31;6100;4;2
+E0021;Chraibi;Reda;H;Audit;Assistant;2025-04-01;5550;4;1
+E0022;Naciri;Mehdi;H;Conseil;Assistant;2023-07-22;4800;2;2
+E0023;Berrada;Nadia;F;Fonctions support;Assistant;2024-09-07;3200;3;0
+E0024;Bennani;Meryem;F;Financial Advisory;Assistant;2021-02-12;5050;3;3
+E0025;El Fassi;Yasmine;F;Fonctions support;Assistant;2019-06-27;5950;5;2
+E0026;Alaoui;Hiba;F;Conseil;Assistant;2020-05-23;7750;4;0
+E0027;Benjelloun;Ayoub;H;Conseil;Assistant;2026-03-10;6950;4;1
+E0028;Haddad;Sara;F;Fiscalité;Assistant;2026-04-18;4450;3;0
+E0029;Alaoui;Anas;H;Audit;Assistant;2025-02-03;4650;4;0
+E0030;Idrissi;Loubna;F;Fonctions support;Assistant;2020-12-27;6550;4;2
+E0031;Haddad;Sara;F;Conseil;Consultant;2021-05-24;9500;3;0
+E0032;Tazi;Sara;F;Fiscalité;Consultant;2021-09-12;11200;3;0
+E0033;Belkadi;Ayoub;H;Conseil;Consultant;2024-11-24;6650;3;4
+E0034;Ouazzani;Adil;H;Fiscalité;Consultant;2021-04-19;9000;3;1
+E0035;Naciri;Salma;F;Audit;Consultant;2025-05-11;6950;3;2
+E0036;Belkadi;Yasmine;F;Conseil;Consultant;2026-08-30;11150;4;0
+E0037;Benjelloun;Reda;H;Audit;Consultant;2023-04-29;12200;3;0
+E0038;Bennani;Karim;H;Conseil;Consultant;2022-05-12;8900;4;3
+E0039;Alaoui;Adil;H;Fonctions support;Consultant;2022-08-15;10000;3;2
+E0040;Berrada;Salma;F;Conseil;Consultant;2025-08-24;7050;3;1
+E0041;Idrissi;Adil;H;Fiscalité;Consultant;2021-03-22;10300;;1
+E0042;Chraibi;Othmane;H;Fiscalité;Consultant;2026-09-07;12600;4;2
+E0043;Belkadi;Karim;H;Conseil;Consultant;2021-05-24;12450;5;1
+E0044;Belkadi;Adil;H;Financial Advisory;Consultant;2026-05-28;12250;3;2
+E0045;Zniber;Houda;F;Financial Advisory;Consultant;2022-03-19;11600;3;0
+E0046;Belkadi;Ghita;F;Financial Advisory;Consultant;2024-12-08;6700;3;4
+E0047;Rami;Hiba;F;Financial Advisory;Consultant;2022-04-05;10250;4;1
+E0048;Rami;Reda;H;Fonctions support;Consultant;2026-08-03;7100;4;0
+E0049;Tazi;Ghita;F;Fonctions support;Consultant;2022-06-02;6450;4;3
+E0050;Amrani;Sara;F;Conseil;Consultant;2023-01-23;9600;2;7
+E0051;Kettani;Othmane;H;Fiscalité;Consultant;2022-07-26;6900;3;4
+E0052;Kettani;Reda;H;Financial Advisory;Consultant;2022-05-11;8700;3;1
+E0053;Alaoui;Adil;H;Financial Advisory;Consultant;2022-07-01;10450;3;2
+E0054;Sefrioui;Hamza;H;Conseil;Consultant;2024-10-11;8850;3;0
+E0055;Idrissi;Mehdi;H;Audit;Consultant;2023-05-15;10600;3;0
+E0056;Bennani;Nadia;F;Fonctions support;Consultant;2026-05-22;10850;3;0
+E0057;Squalli;Reda;H;Fonctions support;Consultant;2023-02-26;8350;5;0
+E0058;Zniber;Reda;H;Financial Advisory;Consultant;2023-07-11;6700;2;0
+E0059;Rami;Ilyas;H;Financial Advisory;Consultant;2023-11-21;8300;4;2
+E0060;Chraibi;Imane;F;Fonctions support;Consultant;2022-05-09;8850;2;1
+E0061;Tazi;Reda;H;Audit;Consultant;2026-06-02;7900;3;0
+E0062;Tazi;Kawtar;F;Audit;Consultant;2024-09-01;12500;4;1
+E0063;Belkadi;Omar;H;Audit;Consultant;2025-07-23;7450;4;0
+E0064;Amrani;Karim;H;Fiscalité;Consultant;2022-11-24;11850;4;3
+E0065;Haddad;Reda;H;Audit;Consultant;2024-08-06;6650;4;0
+E0066;Lahlou;Asmae;F;Fonctions support;Consultant;2022-12-20;8950;5;2
+E0067;Bennani;Hamza;H;Conseil;Consultant;2024-07-27;7500;4;2
+E0068;Lahlou;Kawtar;F;Audit;Consultant;2021-02-05;9350;4;1
+E0069;Squalli;Youssef;H;Fiscalité;Consultant;2021-05-06;10450;3;2
+E0070;Filali;Hicham;H;Fonctions support;Consultant;2023-10-10;8800;4;1
+E0071;Bennani;Yasmine;F;Audit;Consultant;2024-02-06;10100;3;1
+E0072;Chraibi;Salma;F;Financial Advisory;Consultant;2023-09-16;7300;5;2
+E0073;Kettani;Ilyas;H;Conseil;Consultant;2026-05-14;9000;4;1
+E0074;Tazi;Omar;H;Financial Advisory;Consultant;2021-10-10;10900;4;2
+E0075;Rami;Adil;H;Fonctions support;Consultant;2024-02-12;10050;3;2
+E0076;Rami;Sara;F;Fiscalité;Consultant;2024-09-24;8650;3;0
+E0077;Benjelloun;Hiba;F;Conseil;Stagiaire;2022-10-10;10900;3;2
+E0078;Berrada;Loubna;F;Audit;Consultant;2021-02-10;7700;3;2
+E0079;Squalli;Ilyas;H;Fiscalité;Consultant;2022-04-29;7150;3;0
+E0080;Idrissi;Ghita;F;Fonctions support;Consultant;2024-01-21;10000;3;1
+E0081;Haddad;Karim;H;Fiscalité;Senior;2019-11-28;16700;3;2
+E0082;Chraibi;Karim;H;Conseil;Senior;2019-01-15;14700;3;1
+E0083;Tazi;Sara;F;Audit;Senior;2018-03-31;17650;2;2
+E0084;Amrani;Othmane;H;Fonctions support;Senior;2015-04-03;10250;4;0
+E0085;Alaoui;Anas;H;Conseil;Senior;2022-05-12;14100;3;3
+E0086;Naciri;Salma;F;Fiscalité;Senior;2022-06-03;16400;3;0
+E0087;Berrada;Salma;F;Conseil;Senior;2022-06-11;13050;2;0
+E0088;Squalli;Mehdi;H;Conseil;Senior;2015-06-03;10850;3;1
+E0089;Berrada;Hicham;H;Fiscalité;Senior;2026-01-07;12600;4;0
+E0090;Ouazzani;Ayoub;H;Financial Advisory;Senior;2017-08-03;12450;5;1
+E0091;Chraibi;Asmae;F;Fiscalité;Senior;2019-05-23;15000;3;1
+E0092;Sefrioui;Karim;H;Financial Advisory;Senior;2025-01-29;18000;3;0
+E0093;Sefrioui;Anas;H;Fonctions support;Senior;2019-08-25;12650;3;0
+E0094;Naciri;Hicham;H;Conseil;Senior;2024-07-10;16400;2;0
+E0095;Kettani;Hamza;H;Audit;Senior;2022-01-20;10300;1;1
+E0096;Sefrioui;Ayoub;H;Fiscalité;Senior;2016-12-14;11750;3;0
+E0097;El Fassi;Sara;F;Audit;Senior;2016-07-28;10350;3;0
+E0098;Chraibi;Mehdi;H;Financial Advisory;Senior;2019-08-15;12600;4;1
+E0099;Chraibi;Omar;H;Fiscalité;Senior;2025-11-21;10850;5;3
+E0100;Chraibi;Sara;F;Fiscalité;Senior;2017-09-05;18800;3;3
+E0101;Rami;Karim;H;Financial Advisory;Senior;2018-01-08;11400;3;2
+E0102;Tazi;Mehdi;H;Conseil;Senior;2027-03-01;16200;5;0
+E0103;Lahlou;Adil;H;Audit;Senior;2018-06-19;17850;5;1
+E0104;Kettani;Ghita;F;Fiscalité;Senior;2021-09-04;16750;3;0
+E0105;Bennani;Loubna;F;Fonctions support;Senior;2018-04-07;17250;3;2
+E0106;Belkadi;Karim;H;Fonctions support;Senior;2020-06-01;14100;1;0
+E0107;Berrada;Adil;H;Fiscalité;Senior;2017-02-24;15600;3;0
+E0108;Naciri;Asmae;F;Fiscalité;Senior;2023-07-11;13550;3;0
+E0109;Squalli;Youssef;H;Financial Advisory;Senior;2019-05-09;10550;3;0
+E0110;Bennani;Othmane;H;Fonctions support;Senior;2024-11-04;12100;2;0
+E0111;Ouazzani;Sara;F;Fiscalité;Senior;2023-12-23;14800;3;2
+E0112;Lahlou;Ayoub;H;Financial Advisory;Senior;2020-12-07;12150;4;1
+E0113;Sefrioui;Reda;H;Conseil;Senior;2021-04-07;15550;3;1
+E0114;El Fassi;Youssef;H;Fonctions support;Senior;2022-12-18;16000;3;0
+E0115;Filali;Youssef;H;Conseil;Senior;2017-11-22;15050;3;2
+E0116;Kettani;Othmane;H;Fonctions support;Senior;2024-03-21;18500;3;1
+E0117;Bennani;Karim;H;Fiscalité;Senior;2020-11-22;16750;3;2
+E0118;Filali;Salma;F;Financial Advisory;Senior;2015-10-31;16600;3;0
+E0119;Benjelloun;Omar;H;Fonctions support;Manager;2022-03-01;24300;4;4
+E0120;Lahlou;Asmae;F;Fiscalité;Manager;2022-08-30;15700;3;3
+E0121;Alaoui;Hiba;F;Fiscalité;Manager;2024-07-05;24900;4;0
+E0122;Zniber;Othmane;H;Fonctions support;Manager;2020-04-12;16450;3;0
+E0123;Bennani;Kawtar;F;Audit;Manager;2012-08-30;28000;4;4
+E0124;Benjelloun;Youssef;H;Fiscalité;Manager;2022-01-06;24100;4;0
+E0125;Lahlou;Anas;H;Fonctions support;Manager;2021-01-16;27100;3;4
+E0126;Squalli;Hamza;H;Conseil;Manager;2013-02-28;24900;3;1
+E0127;Alaoui;Adil;H;Fonctions support;Manager;2019-03-23;21100;3;2
+E0128;Idrissi;Adil;H;Fonctions support;Manager;2022-06-22;20000;4;3
+E0129;Naciri;Hicham;H;Conseil;Manager;2014-09-16;24400;3;0
+E0130;Squalli;Yasmine;F;Fonctions support;Manager;2014-07-18;18800;3;1
+E0131;Kettani;Othmane;H;Fiscalité;Manager;2021-12-02;27400;3;3
+E0132;Benjelloun;Kawtar;F;Fonctions support;Manager;2009-08-30;21650;4;0
+E0133;Amrani;Hicham;H;Financial Advisory;Manager;2017-06-04;27450;4;0
+E0134;Lahlou;Meryem;F;Fiscalité;Manager;2026-07-03;17000;3;3
+E0135;Benjelloun;Ghita;F;Financial Advisory;Manager;2015-11-17;23250;4;2
+E0136;Kettani;Salma;F;Fiscalité;Manager;2025-03-17;17400;3;3
+E0137;Belkadi;Hamza;H;Audit;Manager;2019-04-24;16250;1;2
+E0138;Filali;Reda;H;Audit;Manager;2013-06-03;18200;1;0
+E0139;Filali;Hamza;H;Conseil;Manager;2019-09-02;21900;3;3
+E0140;Zniber;Reda;H;Financial Advisory;Manager;2022-03-25;23950;1;0
+E0141;El Fassi;Meryem;F;Fiscalité;Directeur;2017-12-25;42150;3;3
+E0142;Alaoui;Hicham;H;Financial Advisory;Directeur;2015-03-23;37200;3;1
+E0143;Berrada;Mehdi;H;Fonctions support;Directeur;2021-07-25;28200;3;2
+E0144;Haddad;Meryem;F;Audit;Directeur;2018-11-26;35600;3;0
+E0145;Filali;Hicham;H;Fonctions support;Directeur;2008-05-20;35950;4;1
+E0146;Idrissi;Ghita;F;Financial Advisory;Directeur;2023-07-25;43650;4;0
+E0147;Filali;Salma;F;Audit;Directeur;2007-07-11;40050;5;2
+E0148;Tazi;Omar;H;Fonctions support;Directeur;2023-04-21;34100;4;0
+E0149;Alaoui;Nadia;F;Conseil;Directeur;2024-12-27;35250;3;1
+E0150;Amrani;Nadia;F;Fonctions support;Directeur;2016-05-05;28050;4;0
